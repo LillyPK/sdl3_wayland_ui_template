@@ -1,0 +1,66 @@
+# Build output
+build/
+build-*/
+cmake-build-*/
+out/
+.cache/
+
+# CMake-generated files (for in-source builds)
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/CTestCostData.txt
+/install_manifest.txt
+/Makefile
+CMakeUserPresets.json
+compile_commands.json
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Conan-generated files
+.conan/
+conanbuild.sh
+conanbuild.ps1
+conanrun.sh
+conanrun.ps1
+conanbuildenv*.sh
+conanbuildenv*.ps1
+conanrunenv*.sh
+conanrunenv*.ps1
+deactivate_conan*.sh
+deactivate_conan*.ps1
+__pycache__/
+*.py[cod]
+
+# Compiled binaries and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Coverage and profiling output
+*.gcda
+*.gcno
+*.profraw
+
+# Editor, tooling, and OS files
+.vscode/
+.idea/
+.clangd/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.user
+
+# Logs
+*.log
